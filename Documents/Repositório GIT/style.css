@@ -308,3 +308,24 @@ footer {
     max-height: 40px;
   }
 }
+.container-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.logo img {
+  max-height: 60px;
+  margin-right: 30px;
+}
+
+.galeria-imagens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.container-nav ul {
+  list-style: none;
+  display: flex;
+}
