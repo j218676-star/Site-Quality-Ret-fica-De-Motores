@@ -4,3 +4,4 @@ git add .
 git commit -m "Publicação do site"
 git push origin master
 pause
+
